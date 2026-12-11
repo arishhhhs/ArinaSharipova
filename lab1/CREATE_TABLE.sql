@@ -8,7 +8,6 @@ CREATE TABLE depot (
 );
 
 CREATE TABLE routes (
-    id SERIAL PRIMARY KEY,
     depo_id INT NOT NULL,
     route_number INT NOT NULL,
     destination VARCHAR(100) NOT NULL,
@@ -17,5 +16,6 @@ CREATE TABLE routes (
     is_electrified BOOLEAN,
     CONSTRAINT fk_routes_depot FOREIGN KEY (depo_id) 
         REFERENCES depot (id) 
-        ON UPDATE CASCADE ON DELETE CASCADE
+        ON UPDATE CASCADE ON DELETE CASCADE,
+    PRIMARY KEY (depo_id, route_numder)
 );
