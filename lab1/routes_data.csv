@@ -1,0 +1,6 @@
+depo_id,route_number,destination,length,is_free,is_electrified
+1,1,Вокзал,12.50,t,t
+1,2,Центр,8.30,t,t
+2,3,Парк,15.00,f,t
+3,4,Завод,10.20,t,f
+4,5,Аэропорт,20.10,f,t
